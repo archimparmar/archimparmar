@@ -51,8 +51,8 @@
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=archimparmar&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=archimparmar&layout=compact&hide_border=true" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=archimparmar&show_icons=true&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=archimparmar&layout=compact&hide_border=true" />
 </p>
 
 ---
